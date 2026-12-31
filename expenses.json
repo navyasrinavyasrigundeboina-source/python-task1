@@ -3,5 +3,10 @@
         "amount": 500.0,
         "category": "education",
         "description": "purchased books"
+    },
+    {
+        "amount": 400.0,
+        "category": "education",
+        "description": "buying books"
     }
 ]
